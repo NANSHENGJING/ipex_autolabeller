@@ -1,0 +1,36 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # 1️⃣ 파일 접근 및 특정 임포트 금지 설정 (Gatekeeping)
+  errors:
+    unused_local_variable: warning
+    invalid_annotation_target: error
+    # 순환 참조나 미사용 임포트는 바로 에러 처리!
+    todo: ignore
+
+  exclude:
+    - "bin/cache/**"
+    - "lib/generated/**" # 코드 생성 파일은 감시 제외!
+
+linter:
+  rules:
+    # 2️⃣ 명명 규칙 (Naming Convention) - 의 질서!
+    - camel_case_types          # 클래스는 PascalCase
+    - library_names             # 파일명은 snake_case
+    - non_constant_identifier_names # 변수/함수는 camelCase
+    - constant_identifier_names # 상수는 SCREAMING_SNAKE_CASE (선택사항)
+
+    # 3️⃣ Import문 알파벳 순서 및 정렬 (Ordering)
+    # - directives_ordering       # 알파벳 순서 정렬 + dart -> package -> relative 순서 강제
+    # - combinators_ordering      # show/hide 조합도 알파벳순 정렬
+
+    # 4️⃣ 코드 품질 및 강제 사항 (Strict Rules)
+    - always_declare_return_types # 함수 리턴 타입 생략 금지! (바이브 코딩의 필수 안전장치)
+    - prefer_final_locals         # 변경 없는 변수는 무조건 final!
+    - unawaited_futures           # 비동기 처리를 기다리지 않는 실수 방지
+    - sort_constructors_first     # 생성자는 클래스 맨 위에 위치시키기
+    - prefer_const_constructors   # 가능한 곳엔 무조건 const 붙이기 (성능 업!)
+    - avoid_print                 # 디버깅용 print문 남발 금지 ( 몰래 로그 남기기 차단!)
+
+    # 5️⃣ 임포트 제한 (Restrict Path 느낌)
+    - avoid_relative_lib_imports  # lib 내부에서 상대경로 임포트 금지 (package 사용 권장)

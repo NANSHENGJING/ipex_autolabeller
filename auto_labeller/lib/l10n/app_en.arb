@@ -1,0 +1,196 @@
+{
+  "@@locale": "en",
+  "login": "LOGIN",
+  "languageKorean": "KOREAN",
+  "languageEnglish": "ENGLISH",
+  "languageJapanese": "JAPANESE",
+  "languageChinese": "CHINESE",
+  "appExit": "The app will exit.",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "apply": "Apply",
+  "test": "Test",
+  "version": "Version",
+  "settings": "Settings",
+  "dpcName": "DPC Name",
+  "apiServer": "API Server",
+  "url": "URL",
+  "centerCode": "Center Code",
+  "plantCode": "Plant Code",
+  "cellSettings": "Cell Settings",
+  "total": "Total",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "peripheralSettings": "Peripheral Settings (PI)",
+  "usePeripheral": "Use PI",
+  "usePort": "Port in Use",
+  "licenseReset": "License Reset",
+  "licenseResetPassword": "Enter password to reset license",
+  "password": "Password",
+  "reset": "Reset",
+  "fileUpload": "File Upload",
+  "deviceId": "Device ID",
+  "remainingDays": "Remaining Days",
+  "initialDate": "Initial Date",
+  "expireDate": "Expire Date",
+  "licenseType": "License Type",
+  "licenseTypeHint": "Enter license type",
+  "inputLicenseKey": "Input your first License key",
+  "restEnd": "End Rest",
+  "testBox": "Test Box",
+  "trialInUse": "Trial in Use",
+  "workDate": "Work Date",
+  "location": "Location",
+  "productCode": "Product Code",
+  "productName": "Product Name",
+  "productBarcode": "Product Barcode",
+  "instructionNumber": "Instruction Number",
+  "instructionNumberAlreadyExist": "Instruction Number already exists in another cell",
+  "invalidInstructionNumber": "Invalid Instruction Number",
+  "pickingInfo": "Picking Information",
+  "noPickingInfoMessage": "no more picking data",  
+  "mismatch": "Mismatch",
+  "instructionMismatch": "Code does not match the instruction.",
+  "ok": "OK",
+  "licenseKey": "License Key",
+  "inputSecondLicenseKey": "Input your second License Key",
+  "daysLicense": "{days} Days License",
+  "@daysLicense": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "customer": "Customer",
+  "locationQty": "Location",
+  "product": "Product",
+  "instructionQty": "Instruction Quantity",
+  "productQty": "{qty} Types",
+  "@productQty": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  },
+  "clipboardCopySuccess": "Copied to clipboard: {text}",
+  "@clipboardCopySuccess": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "clipboardCopyError": "Copy failed: {error}",
+  "@clipboardCopyError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "clipboardEmpty": "Text to copy is empty.",
+  "loggerInitialized": "Logger initialized! (Log file: {path})",
+  "@loggerInitialized": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "piButtonTypeRedOn": "RED_ON",
+  "piButtonTypeRedFlash": "RED_FLASH",
+  "piButtonTypeGreenOn": "GREEN_ON",
+  "piButtonTypeGreenFlash": "GREEN_FLASH",
+  "piButtonTypeNone": "NONE",
+  "cellMapping": "Cell Mapping",
+  "trialExpired": "Trial has expired!",
+  "purchase": "Purchase",
+  "logout": "Logout",
+  "licenseManagement": "License Management",
+  "scannerSettings": "Scanner Settings",
+  "systemSettings": "System Settings",
+  "environmentSettings": "Environment Settings",
+  "logoutConfirm": "You will be logged out",
+  "newVersionAvailable": "A new version is available.\nPlease update!",
+  "currentVersion": "Current Version : {version}",
+  "@currentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "latestVersion": "Latest Version : {version}",
+  "@latestVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "close": "Close",
+  "quantity": "Quantity",
+  "scan": "Scan",
+  "scanHint": "Scan barcode",
+  "next": "Next",
+  "failedToLoadImage": "Failed to load image",
+  "passwordMismatch": "Password does not match.",
+  "licenseResetComplete": "License has been reset.",
+  "licenseKeyHint": "Enter license key",
+  "days": "{days} days",
+  "@days": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "configuration": "Configuration",
+  "peripheralScanner": "Peripheral Scanner",
+  "error": "Error",
+  "restTime": "Rest Time",
+  "cellSettingsError": "Cell settings are incorrect.",
+  "saveComplete": "Save Complete",
+  "index": "Index",
+  "portName": "Port Name",
+  "settingsSaved": "Settings have been saved.",
+  "waitingForSerialPort": "Waiting for serial port...",
+  "license": "License",
+  "serialPort": "Serial Port",
+  "portSettings": "Port Settings",
+  "scannerPort": "Scanner Port",
+  "portNumber": "Port Number",
+  "baudRate": "Baud Rate",
+  "dataBits": "Data Bits",
+  "stopBits": "Stop Bits",
+  "parity": "Parity",
+  "flowControl": "Flow Control",
+  "scanner1": "Scanner #1",
+  "scanner2": "Scanner #2",
+  "noPortInUse": "No port in use",
+  "availablePorts": "Available Ports",
+  "scannerPortConflict": "Scanner #1 and Scanner #2 must use different ports.",
+  "noAvailablePorts": "Cannot use scanner without available ports.",
+  "scanner1Connection": "Scanner #1 connection attempt: {port}",
+  "scanner2Connection": "Scanner #2 connection attempt: {port}",
+  "peripheralSettings": "Peripheral Settings",
+  "piSettings": "Peripheral Settings (PI)",
+  "piUsage": "PI Usage",
+  "portInUse": "Port in Use",
+  "savedPortRetrieved": "Saved port retrieved successfully",
+  "savedPortRetrievalFailed": "Failed to retrieve saved port",
+  "noSavedPort": "No saved port exists",
+  "pi": "PI",
+  "piConnection": "PI connection attempt: {port}",
+  "licenseRegistrationFailed": "License Registration Failed",
+  "licenseTypeMismatch": "License type does not match.\n\nValid license type: {type}",
+  "invalidLicense": "License is not valid.",
+  "licenseRegistrationSuccess": "License Registration Success",
+  "licenseRegistered": "License has been registered.",
+  "uploadComplete": "Complete",
+  "uploadCompleted": "Upload completed.",
+  "uploadFailed": "Failed",
+  "uploadFailedMessage": "Upload failed."
+} 

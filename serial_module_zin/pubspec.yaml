@@ -1,0 +1,18 @@
+name: serial_module_zin
+description: Serial Module for Flutter desktop using flutter_libserialport
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: ">=3.10.4 <4.0.0"
+  flutter: ">=3.18.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_libserialport: ^0.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

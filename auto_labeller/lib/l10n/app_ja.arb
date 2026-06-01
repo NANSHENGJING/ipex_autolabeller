@@ -1,0 +1,191 @@
+{
+  "@@locale": "ja",
+  "login": "ログイン",
+  "languageKorean": "韓国語",
+  "languageEnglish": "英語",
+  "languageJapanese": "日本語",
+  "languageChinese": "中国語",
+  "appExit": "アプリを終了します。",
+  "confirm": "確認",
+  "cancel": "キャンセル",
+  "apply": "適用",
+  "test": "テスト",
+  "version": "バージョン",
+  "settings": "設定",
+  "dpcName": "DPC名",
+  "apiServer": "APIサーバー",
+  "url": "URL",
+  "centerCode": "センターコード",
+  "plantCode": "工場コード",
+  "cellSettings": "セル設定",
+  "total": "全体",
+  "horizontal": "横",
+  "vertical": "縦",
+  "peripheralSettings": "周辺機器設定(PI)",
+  "usePeripheral": "PI使用",
+  "usePort": "使用中ポート",
+  "licenseReset": "ライセンスリセット",
+  "licenseResetPassword": "ライセンスリセットのパスワードを入力してください",
+  "password": "パスワード",
+  "reset": "リセット",
+  "fileUpload": "ファイルアップロード",
+  "deviceId": "デバイスID",
+  "remainingDays": "残り日数",
+  "initialDate": "初期インストール日",
+  "expireDate": "有効期限",
+  "licenseType": "ライセンスタイプ",
+  "licenseTypeHint": "ライセンスタイプを入力してください",
+  "inputLicenseKey": "最初のライセンスキーを入力してください",
+  "restEnd": "休憩終了",
+  "testBox": "テストボックス",
+  "trialInUse": "トライアル使用中",
+  "workDate": "作業日",
+  "location": "場所",
+  "productCode": "製品コード",
+  "productName": "製品名",
+  "productBarcode": "製品バーコード",
+  "instructionNumber": "指示番号",
+  "instructionNumberAlreadyExist": "Instruction Number already exists in another cell",
+  "invalidInstructionNumber": "Invalid Instruction Number",
+  "pickingInfo": "Picking Information",
+  "noPickingInfoMessage": "no more picking data",  
+  "mismatch": "不一致",
+  "instructionMismatch": "指示と一致しないコードです。",
+  "ok": "確認",
+  "licenseKey": "ライセンスキー",
+  "inputSecondLicenseKey": "2番目のライセンスキーを入力してください",
+  "daysLicense": "{days}日ライセンス",
+  "@daysLicense": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "customer": "顧客",
+  "locationQty": "ロケーション",
+  "product": "製品",
+  "instructionQty": "指示数量",
+  "productQty": "{qty}種類",
+  "@productQty": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  },
+  "clipboardCopySuccess": "クリップボードにコピーしました: {text}",
+  "@clipboardCopySuccess": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "clipboardCopyError": "コピーに失敗しました: {error}",
+  "@clipboardCopyError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "clipboardEmpty": "コピーするテキストが空です。",
+  "loggerInitialized": "ロガーを初期化しました！(ログファイル: {path})",
+  "@loggerInitialized": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "piButtonTypeRedOn": "RED_ON",
+  "piButtonTypeRedFlash": "RED_FLASH",
+  "piButtonTypeGreenOn": "GREEN_ON",
+  "piButtonTypeGreenFlash": "GREEN_FLASH",
+  "piButtonTypeNone": "NONE",
+  "cellMapping": "セルマッピング",
+  "trialExpired": "トライアル期間が終了しました！",
+  "purchase": "購入",
+  "logout": "ログアウト",
+  "licenseManagement": "ライセンス管理",
+  "scannerSettings": "スキャナー設定",
+  "systemSettings": "システム設定",
+  "environmentSettings": "環境設定",
+  "logoutConfirm": "ログアウトします",
+  "newVersionAvailable": "新しいバージョンが利用可能です。\nアップデートしてください！",
+  "currentVersion": "現在のバージョン: {version}",
+  "@currentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "latestVersion": "最新バージョン: {version}",
+  "@latestVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "close": "閉じる",
+  "quantity": "数量",
+  "scan": "スキャン",
+  "scanHint": "バーコードをスキャンしてください",
+  "next": "次へ",
+  "failedToLoadImage": "画像の読み込みに失敗しました",
+  "passwordMismatch": "パスワードが一致しません。",
+  "licenseResetComplete": "ライセンスがリセットされました。",
+  "licenseKeyHint": "ライセンスキーを入力してください",
+  "days": "{days}日",
+  "configuration": "環境設定",
+  "peripheralScanner": "周辺機器スキャナー",
+  "error": "エラー",
+  "restTime": "休憩時間",
+  "cellSettingsError": "セル設定が正しくありません。",
+  "saveComplete": "保存完了",
+  "index": "インデックス",
+  "portName": "ポート名",
+  "settingsSaved": "設定が保存されました。",
+  "waitingForSerialPort": "シリアルポート待機中...",
+  "license": "ライセンス",
+  "serialPort": "シリアルポート",
+  "portSettings": "ポート設定",
+  "scannerPort": "スキャナーポート",
+  "portNumber": "ポート番号",
+  "baudRate": "通信速度",
+  "dataBits": "データビット",
+  "stopBits": "ストップビット",
+  "parity": "パリティ",
+  "flowControl": "フロー制御",
+  "scanner1": "スキャナー #1",
+  "scanner2": "スキャナー #2",
+  "noPortInUse": "使用中のポートなし",
+  "availablePorts": "利用可能なポート",
+  "scannerPortConflict": "スキャナー #1とスキャナー #2は異なるポートを選択する必要があります。",
+  "noAvailablePorts": "利用可能なポートがないためスキャナーを使用できません。",
+  "scanner1Connection": "スキャナー #1接続試行: {port}",
+  "scanner2Connection": "スキャナー #2接続試行: {port}",
+  "peripheralSettings": "周辺機器設定",
+  "piSettings": "周辺機器設定(PI)",
+  "piUsage": "PI使用有無",
+  "portInUse": "使用中ポート",
+  "savedPortRetrieved": "保存されたポートの取得に成功しました",
+  "savedPortRetrievalFailed": "保存されたポートの取得に失敗しました",
+  "noSavedPort": "保存されたポートが存在しません",
+  "pi": "PI",
+  "piConnection": "PI接続試行: {port}",
+  "licenseRegistrationFailed": "ライセンス登録失敗",
+  "licenseTypeMismatch": "ライセンスタイプが一致しません。\n\n有効なライセンスタイプ: {type}",
+  "invalidLicense": "ライセンスが無効です。",
+  "licenseRegistrationSuccess": "ライセンス登録成功",
+  "licenseRegistered": "ライセンスが登録されました。",
+  "uploadComplete": "完了",
+  "uploadCompleted": "アップロードが完了しました。",
+  "uploadFailed": "失敗",
+  "uploadFailedMessage": "アップロードに失敗しました。",
+  "apply": "適用",
+  "close": "閉じる"
+} 

@@ -1,0 +1,3 @@
+-keep class com.orhanobut.logger.** { *; }
+-keep interface com.orhanobut.logger.** { *; }
+-dontwarn com.orhanobut.logger.**

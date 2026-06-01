@@ -1,0 +1,37 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # Exclude specific files or folders from analysis, such as generated code.
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "example/**"
+    
+  errors:
+    # Treat some common issues as errors
+    missing_return: error
+    invalid_annotation_target: ignore
+    # Ignore constant_identifier_names since hardware protocols often use uppercase like ScaleType.CAS
+    constant_identifier_names: ignore
+
+linter:
+  # The lint rules applied to this project can be customized here
+  rules:
+    # Error Rules
+    - always_declare_return_types: true
+    - cancel_subscriptions: true
+    - close_sinks: true
+    - valid_regexps: true
+    - avoid_empty_else: true
+    - avoid_relative_lib_imports: true
+
+    # Style Rules
+    - prefer_single_quotes: true
+    - prefer_const_constructors: true
+    - prefer_const_declarations: true
+    - prefer_const_constructors_in_immutables: true
+    - prefer_final_locals: true
+    - annotate_overrides: true
+    
+    # avoid_print rule is kept to the default defined by flutter_lints. 
+    # Use // ignore_for_file: avoid_print when necessary.

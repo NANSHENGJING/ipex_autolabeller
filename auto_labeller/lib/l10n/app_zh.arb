@@ -1,0 +1,198 @@
+{
+  "@@locale": "zh",
+  "login": "登录",
+  "languageKorean": "韩语",
+  "languageEnglish": "英语",
+  "languageJapanese": "日语",
+  "languageChinese": "中文",
+  "appExit": "应用程序将退出。",
+  "confirm": "确认",
+  "cancel": "取消",
+  "apply": "应用",
+  "test": "测试",
+  "version": "版本",
+  "settings": "设置",
+  "dpcName": "DPC名称",
+  "apiServer": "API服务器",
+  "url": "URL",
+  "centerCode": "中心代码",
+  "plantCode": "工厂代码",
+  "cellSettings": "CELL设置",
+  "total": "总数",
+  "horizontal": "水平",
+  "vertical": "垂直",
+  "peripheralSettings": "外围设备设置(PI)",
+  "usePeripheral": "使用PI",
+  "usePort": "使用中的端口",
+  "licenseReset": "许可证重置",
+  "licenseResetPassword": "请输入许可证重置密码",
+  "password": "密码",
+  "reset": "重置",
+  "fileUpload": "文件上传",
+  "deviceId": "设备ID",
+  "remainingDays": "剩余天数",
+  "initialDate": "初始日期",
+  "expireDate": "到期日期",
+  "licenseType": "许可证类型",
+  "licenseTypeHint": "输入您的第一个许可证密钥",
+  "inputLicenseKey": "请输入您的第一个许可证密钥",
+  "restEnd": "结束休息",
+  "testBox": "测试框",
+  "trialInUse": "试用中",
+  "workDate": "工作日期",
+  "location": "位置",
+  "productCode": "产品代码",
+  "productName": "产品名称",
+  "productBarcode": "产品条码",
+  "instructionNumber": "指令编号",
+  "instructionNumberAlreadyExist": "Instruction Number already exists in another cell",
+  "invalidInstructionNumber": "Invalid Instruction Number",
+  "pickingInfo": "Picking Information",
+  "noPickingInfoMessage": "no more picking data",  
+  "mismatch": "不匹配",
+  "instructionMismatch": "代码与指令不匹配。",
+  "ok": "确定",
+  "licenseKey": "许可证密钥",
+  "inputSecondLicenseKey": "请输入您的第二个许可证密钥",
+  "daysLicense": "{days}天许可证",
+  "@daysLicense": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "customer": "客户",
+  "locationQty": "位置",
+  "product": "产品",
+  "instructionQty": "指令数量",
+  "productQty": "{qty}种",
+  "@productQty": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  },
+  "clipboardCopySuccess": "已复制到剪贴板: {text}",
+  "@clipboardCopySuccess": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "clipboardCopyError": "复制失败: {error}",
+  "@clipboardCopyError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "clipboardEmpty": "要复制的文本为空。",
+  "loggerInitialized": "日志记录器已初始化！(日志文件: {path})",
+  "@loggerInitialized": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "piButtonTypeRedOn": "RED_ON",
+  "piButtonTypeRedFlash": "RED_FLASH",
+  "piButtonTypeGreenOn": "GREEN_ON",
+  "piButtonTypeGreenFlash": "GREEN_FLASH",
+  "piButtonTypeNone": "NONE",
+  "cellMapping": "CELL映射",
+  "trialExpired": "试用期已过期！",
+  "purchase": "购买",
+  "logout": "退出登录",
+  "licenseManagement": "许可证管理",
+  "scannerSettings": "扫描仪设置",
+  "systemSettings": "系统设置",
+  "environmentSettings": "环境设置",
+  "logoutConfirm": "您将退出登录",
+  "newVersionAvailable": "有新版本可用。\n请更新！",
+  "currentVersion": "当前版本: {version}",
+  "@currentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "latestVersion": "最新版本: {version}",
+  "@latestVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "close": "关闭",
+  "quantity": "数量",
+  "scan": "扫描",
+  "scanHint": "请扫描条码",
+  "next": "下一步",
+  "failedToLoadImage": "加载图片失败",
+  "passwordMismatch": "密码不匹配",
+  "licenseResetComplete": "许可证已重置。",
+  "licenseKeyHint": "请输入您的第二个许可证密钥",
+  "days": "{days}天",
+  "@days": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "configuration": "环境设置",
+  "peripheralScanner": "外围设备扫描器",
+  "error": "错误",
+  "restTime": "休息时间",
+  "cellSettingsError": "CELL设置不正确。",
+  "saveComplete": "保存完成",
+  "index": "索引",
+  "portName": "端口名称",
+  "settingsSaved": "设置已保存。",
+  "waitingForSerialPort": "等待串口...",
+  "license": "许可证",
+  "serialPort": "串口",
+  "portSettings": "端口设置",
+  "scannerPort": "扫描仪端口",
+  "portNumber": "端口号",
+  "baudRate": "波特率",
+  "dataBits": "数据位",
+  "stopBits": "停止位",
+  "parity": "校验位",
+  "flowControl": "流控制",
+  "scanner1": "扫描仪 #1",
+  "scanner2": "扫描仪 #2",
+  "noPortInUse": "无使用中的端口",
+  "availablePorts": "可用端口",
+  "scannerPortConflict": "扫描仪 #1 和扫描仪 #2 必须使用不同的端口。",
+  "noAvailablePorts": "没有可用端口，无法使用扫描仪。",
+  "scanner1Connection": "扫描仪 #1 连接尝试: {port}",
+  "scanner2Connection": "扫描仪 #2 连接尝试: {port}",
+  "peripheralSettings": "外围设备设置",
+  "piSettings": "外围设备设置(PI)",
+  "piUsage": "PI使用状态",
+  "portInUse": "使用中的端口",
+  "savedPortRetrieved": "已成功获取保存的端口",
+  "savedPortRetrievalFailed": "获取保存的端口失败",
+  "noSavedPort": "不存在保存的端口",
+  "pi": "PI",
+  "piConnection": "PI连接尝试: {port}",
+  "licenseRegistrationFailed": "许可证注册失败",
+  "licenseTypeMismatch": "许可证类型不匹配。\n\n有效的许可证类型: {type}",
+  "invalidLicense": "许可证无效。",
+  "licenseRegistrationSuccess": "许可证注册成功",
+  "licenseRegistered": "许可证已注册。",
+  "uploadComplete": "完成",
+  "uploadCompleted": "上传已完成。",
+  "uploadFailed": "失败",
+  "uploadFailedMessage": "上传失败。",
+  "apply": "应用",
+  "close": "关闭"
+} 
